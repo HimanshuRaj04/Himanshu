@@ -1,0 +1,83 @@
+/* ── PROJECT DETAIL PAGE ──────────────────────────────────── */
+
+.pj-meta-bar {
+  display: flex; flex-wrap: wrap; gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 56px;
+}
+.pj-meta {
+  flex: 1; min-width: 140px;
+  display: flex; flex-direction: column;
+  padding: 18px 22px;
+  border-right: 1px solid var(--border);
+}
+.pj-meta:last-child { border-right: none; }
+.pj-meta-label {
+  font-size: 0.7rem; font-weight: 700;
+  color: var(--muted); letter-spacing: 0.1em;
+  text-transform: uppercase; margin-bottom: 4px;
+}
+.pj-meta span:last-child {
+  font-size: 0.9rem; font-weight: 600; color: var(--navy);
+}
+
+.pj-h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem; color: var(--navy);
+  margin: 48px 0 16px; line-height: 1.2;
+}
+.pj-h3 {
+  font-size: 1rem; font-weight: 700;
+  color: var(--navy-mid); margin: 28px 0 10px;
+}
+.pj-p {
+  font-size: 0.975rem; color: #374151;
+  line-height: 1.8; margin-bottom: 18px;
+}
+.pj-ul { padding-left: 0; margin-bottom: 18px; }
+.pj-ul li {
+  font-size: 0.95rem; color: #374151;
+  padding: 5px 0 5px 24px; position: relative; line-height: 1.7;
+}
+.pj-ul li::before {
+  content: '▸'; position: absolute; left: 0;
+  color: var(--gold); font-size: 0.72rem; top: 8px;
+}
+
+.pj-callout {
+  background: var(--navy);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  margin: 40px 0;
+}
+.pj-callout h3 {
+  font-family: var(--font-mono);
+  font-size: 0.75rem; font-weight: 700;
+  color: var(--gold); letter-spacing: 0.14em;
+  text-transform: uppercase; margin-bottom: 28px;
+}
+.pj-results-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.pj-result { text-align: center; }
+.pj-result-num {
+  display: block;
+  font-family: var(--font-display); font-size: 2rem;
+  color: var(--gold); line-height: 1; margin-bottom: 8px;
+}
+.pj-result-label {
+  font-size: 0.76rem; color: rgba(255,255,255,0.5);
+  line-height: 1.45;
+}
+
+.pj-nav {
+  display: flex; gap: 16px; margin-top: 64px; padding-top: 40px;
+  border-top: 1px solid var(--border); flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .pj-meta-bar { flex-direction: column; }
+  .pj-meta { border-right: none; border-bottom: 1px solid var(--border); }
+  .pj-meta:last-child { border-bottom: none; }
+  .pj-results-grid { grid-template-columns: 1fr 1fr; }
+}
